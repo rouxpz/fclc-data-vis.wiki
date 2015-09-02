@@ -1,0 +1,25 @@
+This wiki will list assignments for every week, and will also serve as a place to post links to finished work and documentation.
+
+One of the best parts of this class will be to see how your classmates have interpreted the assignments. So share your work, and in turn, you'll get to see everyone else's too!
+
+The following will be necessary to consider a homework assignment complete:  
+  1. **Code.** Please post your code in the class Dropbox folder prior to our meeting.  
+  2. **Blog post.** I will expect everyone to document the week's work in some way, via a blog post. Please write about what your goal was, what you tried, what you found simple and what was challenging. Link to the post on this wiki.  
+  3. **Question.** Asking questions is one of the best ways to learn more about programming. While we are covering programming fundamentals, please post a code-related question about the material or assignment every week. You don't have to write your name, but I will be counting every week to make sure all of you have posted something.
+
+## Week 1
+### Assignment
+- [Sign up for a Github account](https://github.com/).  
+- [Download Processing 3.0b5](https://processing.org/download/) on your personal computer.  
+- Join the class' shared Dropbox folder (I will send an invitation link after class).  
+- Send me a link to the blog you will be using for documentation.  
+- Read [Hackers and Painters](http://www.paulgraham.com/hp.html) by Paul Graham. Post a response to the reading in your blog.  
+- Review chapters 1-4 and the associated examples in [Learning Processing](http://www.learningprocessing.com/).  
+- Watch videos 0.0-4.3 in the [ICM Video Series](http://icm.shiffman.net/). There is also [Hello Processing](http://hello.processing.org/), an online tutorial that may be useful as well.  
+- Use Processing to create a simple animated drawing. Feel free to use the functions we used in class this week, but also don't be afraid to try new things and [explore the reference page](https://processing.org/reference/). Upload the sketch to the class Dropbox, and post a link to a blog post documenting the assignment in the [homework wiki](https://github.com/rouxpz/data-vis/wiki/Homework).  
+
+### Questions
+- Example question: Why is it necessary to increment a variable at the end of draw()?
+
+### Add Your Homework Here
+- Roopa Vasudevan: [blog post here](http://itp.nyu.edu/~rv670/blog/?p=15)
