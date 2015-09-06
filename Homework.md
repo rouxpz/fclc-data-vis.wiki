@@ -20,6 +20,8 @@ The following will be necessary to consider a homework assignment complete:
 
 ### Questions
 - Example question: Why is it necessary to increment a variable at the end of draw()?
+- Why does an empty void draw command need to be inserted before the actual code? -CM
+
 
 ### Add Your Homework Here
 - Roopa Vasudevan: [blog post here](http://itp.nyu.edu/~rv670/blog/?p=15)
