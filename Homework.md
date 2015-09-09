@@ -26,3 +26,4 @@ The following will be necessary to consider a homework assignment complete:
 ### Add Your Homework Here
 - Roopa Vasudevan: [blog post here](http://itp.nyu.edu/~rv670/blog/?p=15)
 - Connor Mannion: Home Page w/Hackers and Painters response/reaction to programming (https://mannionatfordham.wordpress.com/)
+- Ben Moore: Blog and Response: http://datavizfall2015.blogspot.com
