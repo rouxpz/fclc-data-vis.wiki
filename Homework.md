@@ -21,6 +21,7 @@ The following will be necessary to consider a homework assignment complete:
 ### Questions
 - Example question: Why is it necessary to increment a variable at the end of draw()?
 - Why does an empty void draw command need to be inserted before the actual code? -CM
+- What would be the setup/form for looping an animation? Would multiple functions need to be created and then called in a ‘while’ loop? -BM
 
 
 ### Add Your Homework Here
