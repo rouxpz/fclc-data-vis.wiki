@@ -29,4 +29,4 @@ The following will be necessary to consider a homework assignment complete:
 - Connor Mannion: Home Page w/Hackers and Painters response/reaction to programming (https://mannionatfordham.wordpress.com/)
 - Ben Moore: Blog and Response: http://datavizfall2015.blogspot.com
 * Emily Tiberio: http://etiberio.weebly.com/data-visualization/homework-1
-- Yanran Xu: https://datavisualizationandrepresentation.wordpress.com/2015/09/10/week-1-animated-drawing/
+- Yanran Xu: https://datavisualizationandrepresentation.wordpress.com
