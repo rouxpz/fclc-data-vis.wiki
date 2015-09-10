@@ -25,6 +25,7 @@ The following will be necessary to consider a homework assignment complete:
 - For putting text in a piece: how can I get the text to come up clearly without resetting the background in the draw function? -ET
 - When mousepressed or mousereleased loop execute, does it have to apply to all the moving shapes?  How to make one shape constantly moving while others controlled by mouse?  -YX
 - How do you decide what type of variable you will need to use?
+- I created a simple animated design and I had to declare twelve coordinates for each shape. When it comes to more complicated designs, are there any easier or more convenient ways? -PL
 
 ### Add Your Homework Here
 - Roopa Vasudevan: [blog post here](http://itp.nyu.edu/~rv670/blog/?p=15)
