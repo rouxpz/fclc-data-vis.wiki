@@ -28,3 +28,4 @@ The following will be necessary to consider a homework assignment complete:
 - Roopa Vasudevan: [blog post here](http://itp.nyu.edu/~rv670/blog/?p=15)
 - Connor Mannion: Home Page w/Hackers and Painters response/reaction to programming (https://mannionatfordham.wordpress.com/)
 - Ben Moore: Blog and Response: http://datavizfall2015.blogspot.com
+-Emily Tiberio: http://etiberio.weebly.com/data-visualization/homework-1
