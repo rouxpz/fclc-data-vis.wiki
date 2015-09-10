@@ -24,6 +24,7 @@ The following will be necessary to consider a homework assignment complete:
 - What would be the setup/form for looping an animation? Would multiple functions need to be created and then called in a ‘while’ loop? -BM
 - For putting text in a piece: how can I get the text to come up clearly without resetting the background in the draw function? -ET
 - When mousepressed or mousereleased loop execute, does it have to apply to all the moving shapes?  How to make one shape constantly moving while others controlled by mouse?  -YX
+- How do you decide what type of variable you will need to use?
 
 ### Add Your Homework Here
 - Roopa Vasudevan: [blog post here](http://itp.nyu.edu/~rv670/blog/?p=15)
@@ -31,3 +32,4 @@ The following will be necessary to consider a homework assignment complete:
 - Ben Moore: Blog and Response: http://datavizfall2015.blogspot.com
 * Emily Tiberio: http://etiberio.weebly.com/data-visualization/homework-1
 - Yanran Xu: https://datavisualizationandrepresentation.wordpress.com
+- Amber Parris: https://amberparris.wordpress.com/2015/09/10/animated-drawing-i/
