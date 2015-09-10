@@ -34,3 +34,4 @@ The following will be necessary to consider a homework assignment complete:
 * Emily Tiberio: http://etiberio.weebly.com/data-visualization/homework-1
 - Yanran Xu: https://datavisualizationandrepresentation.wordpress.com
 - Amber Parris: https://amberparris.wordpress.com/2015/09/10/animated-drawing-i/
+-Pohan Lee : https://pohanlee.wordpress.com/2015/09/10/visual-animation/
