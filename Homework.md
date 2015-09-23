@@ -26,6 +26,7 @@ The following will be necessary to consider a homework assignment complete:
 - When mousepressed or mousereleased loop execute, does it have to apply to all the moving shapes?  How to make one shape constantly moving while others controlled by mouse?  -YX
 - How do you decide what type of variable you will need to use?
 - I created a simple animated design and I had to declare twelve coordinates for each shape. When it comes to more complicated designs, are there any easier or more convenient ways? -PL
+- How can I create an infinite amount of shapes to continually fall? How do I create variety in their speed without doing it manually to each object?-AG
 
 ### Add Your Homework Here
 - Roopa Vasudevan: [blog post here](http://itp.nyu.edu/~rv670/blog/?p=15)
