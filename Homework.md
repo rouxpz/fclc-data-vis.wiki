@@ -36,4 +36,4 @@ The following will be necessary to consider a homework assignment complete:
 - Yanran Xu: https://datavisualizationandrepresentation.wordpress.com
 - Amber Parris: https://amberparris.wordpress.com/2015/09/10/animated-drawing-i/
 - Pohan Lee : https://pohanlee.wordpress.com/
-- Adriana Gallina : https://adrianagallina16.wordpress.com/roopas-data-vis-class/
+- Adriana Gallina : https://adrianagallina16.wordpress.com/2015/09/23/homework-week-1_attempt-at-falling-snow/
