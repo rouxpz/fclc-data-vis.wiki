@@ -16,12 +16,14 @@ The following will be necessary to consider a homework assignment complete:
 - How can I make a shape change direction randomly when it "bounces" off a wall? 
 - How to end a while loop of drawing multiple lines without affecting the execution of the loop? -YX
 - Is there a way to create timed events or a stepped process, so that one animation happens at a separate starting time? B.M.
+- If a shape is drawn where the mouse is clicked, in what way would you make it so that it remained when the mouse is moved?
 
 ### Add Your Homework Here
 - Roopa Vasudevan: [blog post here](http://itp.nyu.edu/~rv670/blog/?p=15)
 *  Emily Tiberio: http://etiberio.weebly.com/data-visualization/conditionals
 -  Yanran Xu: https://wordpress.com/posts/datavisualizationandrepresentation.wordpress.com
 - Moore: http://datavizfall2015.blogspot.com/2015/09/conditional-assignment.html
+- Amber Parris: https://amberparris.wordpress.com/2015/09/24/processing-sketch-with-conditional-logic/
 
 ## Week 1
 ### Assignment
