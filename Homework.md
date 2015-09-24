@@ -14,10 +14,12 @@ The following will be necessary to consider a homework assignment complete:
 
 ### Questions
 - How can I make a shape change direction randomly when it "bounces" off a wall? 
+- How to end a while loop of drawing multiple lines without affecting the execution of the loop? -YX
 
 ### Add Your Homework Here
 - Roopa Vasudevan: [blog post here](http://itp.nyu.edu/~rv670/blog/?p=15)
 *  Emily Tiberio: http://etiberio.weebly.com/data-visualization/conditionals
+-  Yanran Xu: https://wordpress.com/posts/datavisualizationandrepresentation.wordpress.com
 
 ## Week 1
 ### Assignment
