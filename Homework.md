@@ -7,6 +7,17 @@ The following will be necessary to consider a homework assignment complete:
   2. **Blog post.** I will expect everyone to document the week's work in some way, via a blog post. Please write about what your goal was, what you tried, what you found simple and what was challenging. Link to the post on this wiki.  
   3. **Question.** Asking questions is one of the best ways to learn more about programming. While we are covering programming fundamentals, please post a code-related question about the material or assignment every week. You don't have to write your name, but I will be counting every week to make sure all of you have posted something.
 
+## Week 2
+### Assignment
+- Watch videos 5.0-5.4 in the [ICM Video Series](http://icm.shiffman.net/).  
+- Create a Processing sketch that utilizes conditional logic. Upload the sketch to the class Dropbox, and post a link to a blog post documenting the assignment in the [homework wiki](https://github.com/rouxpz/data-vis/wiki/Homework).
+
+### Questions
+- Post your question here
+
+### Add Your Homework Here
+- Roopa Vasudevan: [blog post here](http://itp.nyu.edu/~rv670/blog/?p=15)
+
 ## Week 1
 ### Assignment
 - [Sign up for a Github account](https://github.com/).  
