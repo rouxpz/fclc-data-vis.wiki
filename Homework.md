@@ -13,10 +13,11 @@ The following will be necessary to consider a homework assignment complete:
 - Create a Processing sketch that utilizes conditional logic. Upload the sketch to the class Dropbox, and post a link to a blog post documenting the assignment in the [homework wiki](https://github.com/rouxpz/data-vis/wiki/Homework).
 
 ### Questions
-- Post your question here
+- How can I make a shape change direction randomly when it "bounces" off a wall? 
 
 ### Add Your Homework Here
 - Roopa Vasudevan: [blog post here](http://itp.nyu.edu/~rv670/blog/?p=15)
+-Emily Tiberio: http://etiberio.weebly.com/data-visualization/conditionals
 
 ## Week 1
 ### Assignment
