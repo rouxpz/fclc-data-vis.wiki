@@ -20,6 +20,7 @@ The following will be necessary to consider a homework assignment complete:
 - Roopa Vasudevan: [blog post here](http://itp.nyu.edu/~rv670/blog/?p=15)
 *  Emily Tiberio: http://etiberio.weebly.com/data-visualization/conditionals
 -  Yanran Xu: https://wordpress.com/posts/datavisualizationandrepresentation.wordpress.com
+- Moore: http://datavizfall2015.blogspot.com/2015/09/conditional-assignment.html
 
 ## Week 1
 ### Assignment
