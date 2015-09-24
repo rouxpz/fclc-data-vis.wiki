@@ -15,6 +15,7 @@ The following will be necessary to consider a homework assignment complete:
 ### Questions
 - How can I make a shape change direction randomly when it "bounces" off a wall? 
 - How to end a while loop of drawing multiple lines without affecting the execution of the loop? -YX
+- Is there a way to create timed events or a stepped process, so that one animation happens at a separate starting time?
 
 ### Add Your Homework Here
 - Roopa Vasudevan: [blog post here](http://itp.nyu.edu/~rv670/blog/?p=15)
