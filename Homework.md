@@ -26,6 +26,7 @@ The following will be necessary to consider a homework assignment complete:
 - Moore: http://datavizfall2015.blogspot.com/2015/09/conditional-assignment.html
 - Amber Parris: https://amberparris.wordpress.com/2015/09/24/processing-sketch-with-conditional-logic/
 - Pohan: https://pohanlee.wordpress.com/2015/09/24/asdf/
+- Connor: https://mannionatfordham.wordpress.com/
 
 ## Week 1
 ### Assignment
