@@ -17,7 +17,7 @@ The following will be necessary to consider a homework assignment complete:
 
 ### Add Your Homework Here
 - Roopa Vasudevan: [blog post here](http://itp.nyu.edu/~rv670/blog/?p=15)
--Emily Tiberio: http://etiberio.weebly.com/data-visualization/conditionals
+<br>- Emily Tiberio: http://etiberio.weebly.com/data-visualization/conditionals
 
 ## Week 1
 ### Assignment
