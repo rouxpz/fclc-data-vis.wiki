@@ -7,6 +7,18 @@ The following will be necessary to consider a homework assignment complete:
   2. **Blog post.** I will expect everyone to document the week's work in some way, via a blog post. Please write about what your goal was, what you tried, what you found simple and what was challenging. Link to the post on this wiki.  
   3. **Question.** Asking questions is one of the best ways to learn more about programming. While we are covering programming fundamentals, please post a code-related question about the material or assignment every week. You don't have to write your name, but I will be counting every week to make sure all of you have posted something.
 
+## Week 3
+### Assignment
+- Review chapters 6, 7, 9 and 17 and the associated examples in Learning Processing.
+- Watch videos 6.0-7.3, 9.0-9.4, and 17.0 in the ICM Video Series.
+- Create a Processing sketch that produces a lot of something. These things can all be identical, or can have the same basic structure/foundation with slight tweaks to each thing. You can use functions, arrays, or both to make this happen. Upload the sketch to the class Dropbox, and post a link to a blog post documenting the assignment below.
+
+### Questions
+- Post your question here
+
+### Add Your Homework Here
+- Roopa Vasudevan: [blog post here](http://itp.nyu.edu/~rv670/blog/?p=15)
+
 ## Week 2
 ### Assignment
 - Watch videos 5.0-5.4 in the [ICM Video Series](http://icm.shiffman.net/).  
