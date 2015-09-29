@@ -39,6 +39,7 @@ The following will be necessary to consider a homework assignment complete:
 - Amber Parris: https://amberparris.wordpress.com/2015/09/24/processing-sketch-with-conditional-logic/
 - Pohan: https://pohanlee.wordpress.com/2015/09/24/asdf/
 - Connor: https://mannionatfordham.wordpress.com/
+- Brian: https://glo343.wordpress.com/2015/09/27/global-coordinated-universal-time-zone-internert-usage-infographic/
 
 ## Week 1
 ### Assignment
