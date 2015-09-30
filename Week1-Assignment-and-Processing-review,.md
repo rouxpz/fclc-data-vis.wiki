@@ -1,3 +1,0 @@
-My brief usage and review of the Processing Software take Gooey (Graphical User Interface) to a whole new platform regarding graphic design. Processing ability to alleviate the cumbersome, tedious, mind numbing particulars of coding is respectfully soothing if a programmer is aware of intricacies involve from CPU registry format to HLL. Processing saves the developer from the aspects of thorough programming in which s/he can focus on the artistry in which one seeks.
-
-THIS IS MY BLOG LINK: glo343.wordpress.com.         
