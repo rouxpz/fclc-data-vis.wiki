@@ -19,7 +19,7 @@ The following will be necessary to consider a homework assignment complete:
 
 ### Add Your Homework Here
 - Roopa Vasudevan: [blog post here](http://itp.nyu.edu/~rv670/blog/?p=15)
-- Moore http://datavizfall2015.blogspot.com/2015/09/arrays-functions-etc.html
+- Moore: http://datavizfall2015.blogspot.com/2015/09/arrays-functions-etc.html
 
 ## Week 2
 ### Assignment
