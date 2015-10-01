@@ -15,6 +15,7 @@ The following will be necessary to consider a homework assignment complete:
 
 ### Questions
 - Post your question here
+- When drawing the function with random locations and random colors, how to make the array of things created by that function stay on the background? - YX
 
 ### Add Your Homework Here
 - Roopa Vasudevan: [blog post here](http://itp.nyu.edu/~rv670/blog/?p=15)
