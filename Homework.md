@@ -24,6 +24,7 @@ The following will be necessary to consider a homework assignment complete:
 - Moore: http://datavizfall2015.blogspot.com/2015/09/arrays-functions-etc.html
 - Xu: https://datavisualizationandrepresentation.wordpress.com/2015/10/01/week-3-functions-arrays/
 - Parris: https://amberparris.wordpress.com/2015/10/01/processing-sketch-with-iteration/
+- AG: https://adrianagallina16.wordpress.com/2015/10/01/week-3-repeats-on-repeat/
 
 ## Week 2
 ### Assignment
