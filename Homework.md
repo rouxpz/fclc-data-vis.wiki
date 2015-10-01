@@ -29,7 +29,7 @@ The following will be necessary to consider a homework assignment complete:
 - Parris: https://amberparris.wordpress.com/2015/10/01/processing-sketch-with-iteration/
 - AG: https://adrianagallina16.wordpress.com/2015/10/01/week-3-repeats-on-repeat/
 * Tiberio: http://etiberio.weebly.com/data-visualization/homework-3
--Connor: https://cmannion2014.wordpress.com/2015/10/01/open-sourcing-for-fun-and-profit/
+ -Connor: https://cmannion2014.wordpress.com/2015/10/01/open-sourcing-for-fun-and-profit/
 
 ## Week 2
 ### Assignment
