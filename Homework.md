@@ -16,12 +16,13 @@ The following will be necessary to consider a homework assignment complete:
 ### Questions
 - Post your question here
 - When drawing the function with random locations and random colors, how to make these things created by that function stay on the background by using array? - YX
+- If an object is drawn when the mouse is clicked, how would you create an array to limit the number of items that could be created?
 
 ### Add Your Homework Here
 - Roopa Vasudevan: [blog post here](http://itp.nyu.edu/~rv670/blog/?p=15)
 - Moore: http://datavizfall2015.blogspot.com/2015/09/arrays-functions-etc.html
 - Xu: https://datavisualizationandrepresentation.wordpress.com/2015/10/01/week-3-functions-arrays/
-
+- Parris: https://amberparris.wordpress.com/2015/10/01/processing-sketch-with-iteration/
 ## Week 2
 ### Assignment
 - Watch videos 5.0-5.4 in the [ICM Video Series](http://icm.shiffman.net/).  
