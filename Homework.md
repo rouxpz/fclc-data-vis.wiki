@@ -19,6 +19,7 @@ The following will be necessary to consider a homework assignment complete:
 - If an object is drawn when the mouse is clicked, how would you create an array to limit the number of items that could be created?
 - How do I make a shape pop up in random locations and in the mean time make all of them move in random directions like the movement of the "bouncing ball"? - PL
 -How can I make an animation of a pattern repeat across a screen, with the individual parts of the pattern prompting the next shape?--AG
+-How can I reflect (or flip) a shape along an axis? — ET
 
 ### Add Your Homework Here
 - Roopa Vasudevan: [blog post here](http://itp.nyu.edu/~rv670/blog/?p=15)
@@ -26,6 +27,7 @@ The following will be necessary to consider a homework assignment complete:
 - Xu: https://datavisualizationandrepresentation.wordpress.com/2015/10/01/week-3-functions-arrays/
 - Parris: https://amberparris.wordpress.com/2015/10/01/processing-sketch-with-iteration/
 - AG: https://adrianagallina16.wordpress.com/2015/10/01/week-3-repeats-on-repeat/
+* Tiberio: http://etiberio.weebly.com/data-visualization/homework-3
 
 ## Week 2
 ### Assignment
