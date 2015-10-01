@@ -17,6 +17,7 @@ The following will be necessary to consider a homework assignment complete:
 - Post your question here
 - When drawing the function with random locations and random colors, how to make these things created by that function stay on the background by using array? - YX
 - If an object is drawn when the mouse is clicked, how would you create an array to limit the number of items that could be created?
+- How do I make a shape pop up in random locations and in the mean time make all of them move in random directions like the movement of the "bouncing ball"? - PL
 
 ### Add Your Homework Here
 - Roopa Vasudevan: [blog post here](http://itp.nyu.edu/~rv670/blog/?p=15)
