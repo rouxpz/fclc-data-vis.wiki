@@ -7,6 +7,18 @@ The following will be necessary to consider a homework assignment complete:
   2. **Blog post.** I will expect everyone to document the week's work in some way, via a blog post. Please write about what your goal was, what you tried, what you found simple and what was challenging. Link to the post on this wiki.  
   3. **Question.** Asking questions is one of the best ways to learn more about programming. While we are covering programming fundamentals, please post a code-related question about the material or assignment every week. You don't have to write your name, but I will be counting every week to make sure all of you have posted something.
 
+## Week 4
+### Assignment
+- Review chapters 8 and 18 and the associated examples in Learning Processing.
+- Watch videos 8.0-8.5 and 18.3 - 18.5 in the ICM Video Series.
+- Pick a dataset from the ones provided on the class GitHub or Dropbox, and create a simple visualization from the data. Alternately, you may use a data source of your choosing.
+
+### Questions
+- Post your question here
+
+### Add Your Homework Here
+- Roopa Vasudevan: [blog post here](http://itp.nyu.edu/~rv670/blog/?p=15)
+
 ## Week 3
 ### Assignment
 - Review chapters 6, 7, 9 and 17 and the associated examples in Learning Processing.
