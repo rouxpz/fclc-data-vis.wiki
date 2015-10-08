@@ -29,7 +29,7 @@ The following will be necessary to consider a homework assignment complete:
 - Moore: http://datavizfall2015.blogspot.com/2015/10/basic-data-visualization.html
 * Tiberio: http://etiberio.weebly.com/data-visualization/october-08th-2015
 - Parris: https://amberparris.wordpress.com/2015/10/08/tabular-data-visualization/
--AG: https://adrianagallina16.wordpress.com/2015/10/08/week-4-sketch-bond-data-visual/
+-AG: https://adrianagallina16.wordpress.com/2015/10/08/week-4-sketch-bond-data-visual/  
 -CM: https://mannionatfordham.wordpress.com/
 
 ## Week 3
