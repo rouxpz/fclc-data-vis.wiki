@@ -7,6 +7,25 @@ The following will be necessary to consider a homework assignment complete:
   2. **Blog post.** I will expect everyone to document the week's work in some way, via a blog post. Please write about what your goal was, what you tried, what you found simple and what was challenging. Link to the post on this wiki.  
   3. **Question.** Asking questions is one of the best ways to learn more about programming. While we are covering programming fundamentals, please post a code-related question about the material or assignment every week. You don't have to write your name, but I will be counting every week to make sure all of you have posted something.
 
+## Week 5
+### Assignment
+HOMEWORK: Read Art and the API by Jer Thorp. Post a response to your blog.
+HOMEWORK: Pick a JSON dataset from the ones provided on the class GitHub or Dropbox, and create a simple visualization from the data. Alternately, you may use a JSON source or API of your choosing. You can find more JSON sources here.
+HOMEWORK: Come up with an idea for a midterm project. This is a collaborative effort (I will assign teams during class). Write a description of your idea and post it to your blog. BE THOROUGH; clearly explain what the data source is, what the intended visual will be and the process you will use to make it happen.
+HOMEWORK: Post any questions you have about ANY of the programming concepts covered so far to the homework wiki by Wednesday night.
+
+### Pairs
+* Adriana and Yanran
+* Connor and Amber
+* Brian and Pohan
+* Emily and Ben
+
+### Post Questions Here
+* Example question
+
+### Add your homework here
+* Name, homework link
+
 ## Week 4
 ### Assignment
 - Review chapters 8 and 18 and the associated examples in Learning Processing.
