@@ -26,7 +26,7 @@ The following will be necessary to consider a homework assignment complete:
 - Xu:https://datavisualizationandrepresentation.wordpress.com/2015/10/07/week-4-data-sets-visualization/
 - Moore: http://datavizfall2015.blogspot.com/2015/10/basic-data-visualization.html
 * Tiberio: http://etiberio.weebly.com/data-visualization/october-08th-2015
-- https://amberparris.wordpress.com/2015/10/08/tabular-data-visualization/
+- Parris: https://amberparris.wordpress.com/2015/10/08/tabular-data-visualization/
 
 ## Week 3
 ### Assignment
