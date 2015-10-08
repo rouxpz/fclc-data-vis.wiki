@@ -9,10 +9,10 @@ The following will be necessary to consider a homework assignment complete:
 
 ## Week 5
 ### Assignment
-HOMEWORK: Read Art and the API by Jer Thorp. Post a response to your blog.
-HOMEWORK: Pick a JSON dataset from the ones provided on the class GitHub or Dropbox, and create a simple visualization from the data. Alternately, you may use a JSON source or API of your choosing. You can find more JSON sources here.
-HOMEWORK: Come up with an idea for a midterm project. This is a collaborative effort (I will assign teams during class). Write a description of your idea and post it to your blog. BE THOROUGH; clearly explain what the data source is, what the intended visual will be and the process you will use to make it happen.
-HOMEWORK: Post any questions you have about ANY of the programming concepts covered so far to the homework wiki by Wednesday night.
+- Read [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api) by Jer Thorp. Post a response to your blog.
+- Pick a JSON dataset from the ones provided on the class GitHub or Dropbox, and create a simple visualization from the data. Alternately, you may use a JSON source or API of your choosing. [You can find more JSON sources here.](https://catalog.data.gov/dataset?res_format=JSON)
+- Come up with an idea for a midterm project. This is a collaborative effort; pairs are listed below. Write a description of your idea and post it to BOTH of your blogs. BE THOROUGH; clearly explain what the data source is, what the intended visual will be and the process you will use to make it happen.
+- Post any questions you have about ANY of the programming concepts covered so far to the homework wiki *by Wednesday night*. I will cover all of these questions in review in class next week.
 
 ### Pairs
 * Adriana and Yanran
