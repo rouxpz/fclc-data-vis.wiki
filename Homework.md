@@ -22,6 +22,7 @@ The following will be necessary to consider a homework assignment complete:
 ### Add Your Homework Here
 - Roopa Vasudevan: [blog post here](http://itp.nyu.edu/~rv670/blog/?p=15)
 - Xu:https://datavisualizationandrepresentation.wordpress.com/2015/10/07/week-4-data-sets-visualization/
+- Moore: http://datavizfall2015.blogspot.com/2015/10/basic-data-visualization.html
 
 
 ## Week 3
