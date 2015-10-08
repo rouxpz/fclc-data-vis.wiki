@@ -16,6 +16,8 @@ The following will be necessary to consider a homework assignment complete:
 ### Questions
 - Post your question here
 - How do I display text on the graph with both textual description and data from the CSV documentlike what we did with printLn? -YX
+-When scraping data that is of a certain real-world type (currency for example), is it possible to break up the data into different parts in order to correct syntax (i.e. add in a comma every three digits)? B.M.
+- Is it possible to have the text appear in front of all other objects on screen, so it does not get cut off by the next bar in the bar graph? B.M.
 
 ### Add Your Homework Here
 - Roopa Vasudevan: [blog post here](http://itp.nyu.edu/~rv670/blog/?p=15)
