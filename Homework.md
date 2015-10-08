@@ -19,13 +19,14 @@ The following will be necessary to consider a homework assignment complete:
 -When scraping data that is of a certain real-world type (currency for example), is it possible to break up the data into different parts in order to correct syntax (i.e. add in a comma every three digits)? B.M.
 - Is it possible to have the text appear in front of all other objects on screen, so it does not get cut off by the next bar in the bar graph? B.M.
 * What is the best way to label an axis on a graph (an array)?  ET
+- How do you refer to a specific space in an array and perform a function based on this?
 
 ### Add Your Homework Here
 - Roopa Vasudevan: [blog post here](http://itp.nyu.edu/~rv670/blog/?p=15)
 - Xu:https://datavisualizationandrepresentation.wordpress.com/2015/10/07/week-4-data-sets-visualization/
 - Moore: http://datavizfall2015.blogspot.com/2015/10/basic-data-visualization.html
 * Tiberio: http://etiberio.weebly.com/data-visualization/october-08th-2015
-
+- https://amberparris.wordpress.com/2015/10/08/tabular-data-visualization/
 
 ## Week 3
 ### Assignment
