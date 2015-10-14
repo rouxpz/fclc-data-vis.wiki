@@ -26,7 +26,7 @@ The following will be necessary to consider a homework assignment complete:
 for (int i = 0; i < 5; i++) {
     x[i] = 100*i;
   }
-*
+* I'm a little lost on when to use a boolean. When is it absolutely neccessary to use a boolean? -CM
 *
 *
 *
