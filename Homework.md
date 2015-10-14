@@ -21,8 +21,15 @@ The following will be necessary to consider a homework assignment complete:
 * Emily and Ben
 
 ### Post Questions Here
-* Example question
+*Can you explain in laymen's terms what this coding does and means?   AG
 
+for (int i = 0; i < 5; i++) {
+    x[i] = 100*i;
+  }
+*
+*
+*
+*
 ### Add your homework here
 * Name, homework link
 
