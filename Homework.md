@@ -36,7 +36,8 @@ for (int i = 0; i < 5; i++) {
 ### Add your homework here
 * Name, homework link
 * Xu: https://wordpress.com/posts/datavisualizationandrepresentation.wordpress.com
-- Moore: http://datavizfall2015.blogspot.com/2015/10/json-assignment.html
+- Moore: Code: http://datavizfall2015.blogspot.com/2015/10/json-assignment.html,  
+         Article Response: http://datavizfall2015.blogspot.com/2015/10/article-response-art-and-api.html
 
 ## Week 4
 ### Assignment
