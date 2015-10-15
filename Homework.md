@@ -41,6 +41,7 @@ for (int i = 0; i < 5; i++) {
 -Mannion: Response (https://mannionatfordham.wordpress.com/2015/10/15/art-and-the-api-response/)
 - Parris: https://amberparris.wordpress.com/2015/10/15/
 * Tiberio: http://etiberio.weebly.com/data-visualization/october-15th-2015
+-Adriana: https://adrianagallina16.wordpress.com/2015/10/15/midterm-proposal-mahattan-michelin-star-restaurants/
 
 ## Week 4
 ### Assignment
