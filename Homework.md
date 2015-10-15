@@ -39,7 +39,7 @@ for (int i = 0; i < 5; i++) {
 - Moore: Code: http://datavizfall2015.blogspot.com/2015/10/json-assignment.html,  
          Article Response: http://datavizfall2015.blogspot.com/2015/10/article-response-art-and-api.html
 -Mannion: Response (https://mannionatfordham.wordpress.com/2015/10/15/art-and-the-api-response/)
-
+- Parris: https://amberparris.wordpress.com/2015/10/15/json-visualization/, https://amberparris.wordpress.com/2015/10/15/midterm-project-proposal/, https://amberparris.wordpress.com/2015/10/15/art-and-the-api/
 
 ## Week 4
 ### Assignment
