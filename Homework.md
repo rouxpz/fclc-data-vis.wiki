@@ -27,7 +27,7 @@ for (int i = 0; i < 5; i++) {
     x[i] = 100*i;
   }
 * I'm a little lost on when to use a boolean. When is it absolutely neccessary to use a boolean? -CM
-* How to parce JSON data that has columns and different arrays into graphs in the form of table?
+* How to parce JSON data that has columns and different arrays into graphs in the form of table? -Xu
 *
 *
 
