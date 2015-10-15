@@ -33,7 +33,7 @@ for (int i = 0; i < 5; i++) {
 
 ### Add your homework here
 * Name, homework link
--Xu: https://wordpress.com/posts/datavisualizationandrepresentation.wordpress.com
+*Xu: https://wordpress.com/posts/datavisualizationandrepresentation.wordpress.com
 
 ## Week 4
 ### Assignment
