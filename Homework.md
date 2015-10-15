@@ -21,7 +21,7 @@ The following will be necessary to consider a homework assignment complete:
 * Emily and Ben
 
 ### Post Questions Here
-*Can you explain in laymen's terms what this coding does and means?   AG
+* Can you explain in laymen's terms what this coding does and means?   AG
 
 for (int i = 0; i < 5; i++) {
     x[i] = 100*i;
@@ -38,10 +38,10 @@ for (int i = 0; i < 5; i++) {
 * Xu: https://wordpress.com/posts/datavisualizationandrepresentation.wordpress.com
 - Moore: Code: http://datavizfall2015.blogspot.com/2015/10/json-assignment.html,  
          Article Response: http://datavizfall2015.blogspot.com/2015/10/article-response-art-and-api.html
--Mannion: Response (https://mannionatfordham.wordpress.com/2015/10/15/art-and-the-api-response/)
+- Mannion: Response (https://mannionatfordham.wordpress.com/2015/10/15/art-and-the-api-response/)
 - Parris: https://amberparris.wordpress.com/2015/10/15/
 * Tiberio: http://etiberio.weebly.com/data-visualization/october-15th-2015
--Adriana: https://adrianagallina16.wordpress.com/2015/10/15/midterm-proposal-mahattan-michelin-star-restaurants/
+- Adriana: https://adrianagallina16.wordpress.com/2015/10/15/midterm-proposal-mahattan-michelin-star-restaurants/
 
 ## Week 4
 ### Assignment
