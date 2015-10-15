@@ -28,8 +28,9 @@ for (int i = 0; i < 5; i++) {
   }
 * I'm a little lost on when to use a boolean. When is it absolutely neccessary to use a boolean? -CM
 * How to parce JSON data that has columns and different arrays into graphs in the form of table? -Xu
-*
-*
+- If we wanted animate a visualization that uses data from either a CSV or JSON, does the code for the animation go in the draw function in the main body, or within the display function inside the class? B.M.
+- For JSON files that have different sections with id #’s, what is the syntax for calling specifically that section of JSON objects, and the ones nested inside of it? B.M.
+
 
 ### Add your homework here
 * Name, homework link
