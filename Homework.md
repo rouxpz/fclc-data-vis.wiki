@@ -68,6 +68,7 @@ for (int i = 0; i < 5; i++) {
 - Parris: https://amberparris.wordpress.com/2015/10/08/tabular-data-visualization/
 -AG: https://adrianagallina16.wordpress.com/2015/10/08/week-4-sketch-bond-data-visual/  
 -CM: https://mannionatfordham.wordpress.com/
+-Hickman: https://glo343.wordpress.com/2015/11/04/animal-adoptions/
 
 ## Week 3
 ### Assignment
@@ -107,7 +108,7 @@ for (int i = 0; i < 5; i++) {
 
 ### Add Your Homework Here
 - Roopa Vasudevan: [blog post here](http://itp.nyu.edu/~rv670/blog/?p=15)
-- Hickman:https://wordpress.com/post/99171991/33/
+- Hickman:https: https://glo343.wordpress.com/2015/11/04/dispersing-rectangles/
 *  Emily Tiberio: http://etiberio.weebly.com/data-visualization/conditionals
 -  Yanran Xu: https://wordpress.com/posts/datavisualizationandrepresentation.wordpress.com
 - Moore: http://datavizfall2015.blogspot.com/2015/09/conditional-assignment.html
