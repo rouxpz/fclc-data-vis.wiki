@@ -107,6 +107,7 @@ for (int i = 0; i < 5; i++) {
 
 ### Add Your Homework Here
 - Roopa Vasudevan: [blog post here](http://itp.nyu.edu/~rv670/blog/?p=15)
+- Hickman:https://wordpress.com/post/99171991/33/
 *  Emily Tiberio: http://etiberio.weebly.com/data-visualization/conditionals
 -  Yanran Xu: https://wordpress.com/posts/datavisualizationandrepresentation.wordpress.com
 - Moore: http://datavizfall2015.blogspot.com/2015/09/conditional-assignment.html
