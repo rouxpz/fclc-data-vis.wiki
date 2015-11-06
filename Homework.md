@@ -66,9 +66,9 @@ for (int i = 0; i < 5; i++) {
 - Moore: http://datavizfall2015.blogspot.com/2015/10/basic-data-visualization.html
 * Tiberio: http://etiberio.weebly.com/data-visualization/october-08th-2015
 - Parris: https://amberparris.wordpress.com/2015/10/08/tabular-data-visualization/
--AG: https://adrianagallina16.wordpress.com/2015/10/08/week-4-sketch-bond-data-visual/  
--CM: https://mannionatfordham.wordpress.com/
--Hickman: https://glo343.wordpress.com/2015/11/04/animal-adoptions/
+- AG: https://adrianagallina16.wordpress.com/2015/10/08/week-4-sketch-bond-data-visual/  
+- CM: https://mannionatfordham.wordpress.com/
+- Hickman: https://glo343.wordpress.com/2015/11/04/animal-adoptions/
 
 ## Week 3
 ### Assignment
