@@ -7,6 +7,22 @@ The following will be necessary to consider a homework assignment complete:
   2. **Blog post.** I will expect everyone to document the week's work in some way, via a blog post. Please write about what your goal was, what you tried, what you found simple and what was challenging. Link to the post on this wiki.  
   3. **Question.** Asking questions is one of the best ways to learn more about programming. While we are covering programming fundamentals, please post a code-related question about the material or assignment every week. You don't have to write your name, but I will be counting every week to make sure all of you have posted something.
 
+## Week 9
+### Assignment
+
+### Post link to final project proposal here
+- Adriana:
+- Amber:
+- Ben:
+- Brian:
+- Connor:
+- Emily:
+- Pohan:
+- Yani:
+
+### Add your homework here
+* Name, [homework link]()
+
 ## Week 5
 ### Assignment
 - Read [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api) by Jer Thorp. Post a response to your blog.
