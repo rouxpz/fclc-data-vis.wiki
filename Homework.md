@@ -9,6 +9,13 @@ The following will be necessary to consider a homework assignment complete:
 
 ## Week 9
 ### Assignment
+- Pick a text - novel, poem, scientific paper, whatever - and utilize it as a data source. Some ideas are:
+  - Creatively remix the content using Markov Chains
+  - Write a text concordance sketch
+  - Visualize the number of words used, where certain words are used, or frequency of character/person names
+- Read Long Live The Web by Tim Berners-Lee. Post a response in your blog.
+- Download the p5.js Editor.
+- Come up with an idea for a final project. This should be an individual work. Post a detailed description of the project on your blog - what the dataset is, how you're planning on representing it, and what meaning you're hoping to convey to your audience.
 
 ### Post link to final project proposal here
 - Adriana:
