@@ -29,6 +29,7 @@ The following will be necessary to consider a homework assignment complete:
 
 ### Add your homework here
 * Name, [homework link]()
+- Yani, https://wordpress.com/posts/datavisualizationandrepresentation.wordpress.com
 
 ## Week 5
 ### Assignment
