@@ -25,7 +25,7 @@ The following will be necessary to consider a homework assignment complete:
 - Connor:
 - Emily:
 - Pohan:
-- Yani:
+- Yani: https://datavisualizationandrepresentation.wordpress.com/2015/11/12/final-project-proposal/
 
 ### Add your homework here
 * Name, [homework link]()
