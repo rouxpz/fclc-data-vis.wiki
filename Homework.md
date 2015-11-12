@@ -21,7 +21,7 @@ The following will be necessary to consider a homework assignment complete:
 - Adriana:
 - Amber:
 - Ben:
-- Brian: https://glo343.wordpress.com/2015/11/08/www-independececapitialismcontrol/
+- Brian:https://glo343.wordpress.com/2015/11/12/final-presentation-proposal/ 
 - Connor: https://mannionatfordham.wordpress.com/2015/11/12/final-project-dataset-free-information/
 - Emily:
 - Pohan:
@@ -29,6 +29,7 @@ The following will be necessary to consider a homework assignment complete:
 
 ### Add your homework here
 * Name, [homework link]()
+- Brian: https://glo343.wordpress.com/2015/11/08/www-independececapitialismcontrol/
 - Yani, https://wordpress.com/posts/datavisualizationandrepresentation.wordpress.com
 - Moore Article Response: http://datavizfall2015.blogspot.com/2015/11/berners-lees-piece-begins-with.html
 code: http://datavizfall2015.blogspot.com/2015/11/working-with-text.html 
