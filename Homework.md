@@ -34,6 +34,7 @@ The following will be necessary to consider a homework assignment complete:
 - Moore Article Response: http://datavizfall2015.blogspot.com/2015/11/berners-lees-piece-begins-with.html
 code: http://datavizfall2015.blogspot.com/2015/11/working-with-text.html 
 - Mannion: https://mannionatfordham.wordpress.com/2015/11/12/long-live-the-web-response/
+-Adriana: https://adrianagallina16.wordpress.com/2015/11/12/long-live-the-web/
 
 
 ## Week 5
