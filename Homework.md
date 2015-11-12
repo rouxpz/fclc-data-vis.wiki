@@ -30,6 +30,9 @@ The following will be necessary to consider a homework assignment complete:
 ### Add your homework here
 * Name, [homework link]()
 - Yani, https://wordpress.com/posts/datavisualizationandrepresentation.wordpress.com
+- Moore Article Response: http://datavizfall2015.blogspot.com/2015/11/berners-lees-piece-begins-with.html and code: http://datavizfall2015.blogspot.com/2015/11/working-with-text.html 
+
+
 
 ## Week 5
 ### Assignment
