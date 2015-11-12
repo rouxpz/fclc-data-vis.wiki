@@ -72,6 +72,7 @@ for (int i = 0; i < 5; i++) {
 - Adriana: https://adrianagallina16.wordpress.com/2015/10/15/midterm-proposal-mahattan-michelin-star-restaurants/
 -Adriana: https://adrianagallina16.wordpress.com/2015/10/16/week-5-hw/
 -Brian: https://glo343.wordpress.com/2015/11/04/animal-adoptions/
+-Brian:https://glo343.wordpress.com/2015/11/12/global-protest-representation-midterm-proposal/
 ## Week 4
 ### Assignment
 - Review chapters 8 and 18 and the associated examples in Learning Processing.
