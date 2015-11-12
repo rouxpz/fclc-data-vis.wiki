@@ -21,7 +21,7 @@ The following will be necessary to consider a homework assignment complete:
 - Adriana:
 - Amber:
 - Ben:
-- Brian:
+- Brian: https://glo343.wordpress.com/2015/11/08/www-independececapitialismcontrol/
 - Connor: https://mannionatfordham.wordpress.com/2015/11/12/final-project-dataset-free-information/
 - Emily:
 - Pohan:
