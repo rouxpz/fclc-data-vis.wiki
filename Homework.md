@@ -20,7 +20,7 @@ The following will be necessary to consider a homework assignment complete:
 ### Post link to final project proposal here
 - Adriana: https://adrianagallina16.wordpress.com/2015/11/12/final-wordiness/
 - Amber:
-- Ben:
+- Ben: http://datavizfall2015.blogspot.com/2015/11/final-project-proposal.html
 - Brian:https://glo343.wordpress.com/2015/11/12/final-presentation-proposal/ 
 - Connor: https://mannionatfordham.wordpress.com/2015/11/12/final-project-dataset-free-information/
 - Emily:
