@@ -22,7 +22,7 @@ The following will be necessary to consider a homework assignment complete:
 - Amber:
 - Ben:
 - Brian:
-- Connor:
+- Connor: https://mannionatfordham.wordpress.com/2015/11/12/final-project-dataset-free-information/
 - Emily:
 - Pohan:
 - Yani: https://datavisualizationandrepresentation.wordpress.com/2015/11/12/final-project-proposal/
@@ -32,7 +32,7 @@ The following will be necessary to consider a homework assignment complete:
 - Yani, https://wordpress.com/posts/datavisualizationandrepresentation.wordpress.com
 - Moore Article Response: http://datavizfall2015.blogspot.com/2015/11/berners-lees-piece-begins-with.html
 code: http://datavizfall2015.blogspot.com/2015/11/working-with-text.html 
-
+- Mannion: https://mannionatfordham.wordpress.com/2015/11/12/long-live-the-web-response/
 
 
 ## Week 5
