@@ -18,7 +18,7 @@ The following will be necessary to consider a homework assignment complete:
 - Come up with an idea for a final project. This should be an individual work. Post a detailed description of the project on your blog - what the dataset is, how you're planning on representing it, and what meaning you're hoping to convey to your audience.
 
 ### Post link to final project proposal here
-- Adriana:
+- Adriana: https://adrianagallina16.wordpress.com/2015/11/12/final-wordiness/
 - Amber:
 - Ben:
 - Brian:https://glo343.wordpress.com/2015/11/12/final-presentation-proposal/ 
