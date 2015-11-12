@@ -71,7 +71,7 @@ for (int i = 0; i < 5; i++) {
 * Tiberio: http://etiberio.weebly.com/data-visualization/october-15th-2015
 - Adriana: https://adrianagallina16.wordpress.com/2015/10/15/midterm-proposal-mahattan-michelin-star-restaurants/
 -Adriana: https://adrianagallina16.wordpress.com/2015/10/16/week-5-hw/
-
+-Brian: https://glo343.wordpress.com/2015/11/04/animal-adoptions/
 ## Week 4
 ### Assignment
 - Review chapters 8 and 18 and the associated examples in Learning Processing.
