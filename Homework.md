@@ -122,7 +122,7 @@ for (int i = 0; i < 5; i++) {
 - AG: https://adrianagallina16.wordpress.com/2015/10/01/week-3-repeats-on-repeat/
 * Tiberio: http://etiberio.weebly.com/data-visualization/homework-3
  -Connor: https://cmannion2014.wordpress.com/2015/10/01/open-sourcing-for-fun-and-profit/
-
+- Brian:https://glo343.wordpress.com/2015/11/04/dispersing-rectangles/
 ## Week 2
 ### Assignment
 - Watch videos 5.0-5.4 in the [ICM Video Series](http://icm.shiffman.net/).  
