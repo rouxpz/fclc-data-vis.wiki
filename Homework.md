@@ -23,7 +23,7 @@ The following will be necessary to consider a homework assignment complete:
 - Ben: http://datavizfall2015.blogspot.com/2015/11/final-project-proposal.html
 - Brian:https://glo343.wordpress.com/2015/11/12/final-presentation-proposal/ 
 - Connor: https://mannionatfordham.wordpress.com/2015/11/12/final-project-dataset-free-information/
-- Emily:
+- Emily: http://etiberio.weebly.com/data-visualization/final-project-quantified-self-and-spending
 - Pohan:https://docs.google.com/presentation/d/1BxO2rLMydwqQUwT3Ezvg1CKAShvphGn9WmeUML7-QK4/edit?usp=sharing
 - Yani: https://datavisualizationandrepresentation.wordpress.com/2015/11/12/final-project-proposal/
 
@@ -37,6 +37,7 @@ code: http://datavizfall2015.blogspot.com/2015/11/working-with-text.html
 - Mannion: https://mannionatfordham.wordpress.com/2015/11/12/long-live-the-web-response/, https://mannionatfordham.wordpress.com/2015/11/12/the-philosophy-of-a-penguin/
 -Adriana: https://adrianagallina16.wordpress.com/2015/11/12/long-live-the-web/
 - Amber: https://amberparris.wordpress.com/2015/11/12/long-live-the-web/
+- Emily: http://etiberio.weebly.com/data-visualization/week-9-homework
 
 
 ## Week 5
