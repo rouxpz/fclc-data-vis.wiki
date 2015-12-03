@@ -8,7 +8,7 @@ The following will be necessary to consider a homework assignment complete:
   3. **Question.** Asking questions is one of the best ways to learn more about programming. While we are covering programming fundamentals, please post a code-related question about the material or assignment every week. You don't have to write your name, but I will be counting every week to make sure all of you have posted something.
 
 ## Final Project Presentations & Documentation
-Please post documentation of your final project here (in the form of a link to a blog post). Here are the things I am expecting to see in your presentation and documentation:
+Please post documentation of your final project here (in the form of a link to a blog post). Please also post your source code in the class Dropbox. Here are the things I am expecting to see in your presentation and documentation:
   - Title
   - 1-2 sentence description of the project
   - Your inspiration and reason for creating this project
