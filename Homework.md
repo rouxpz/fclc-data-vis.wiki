@@ -14,7 +14,7 @@ Please post documentation of your final project here (in the form of a link to a
   - Your inspiration and reason for creating this project
   - What the data set is and what your plan was to visualize it
   - A working demo, video documentation, or some other illustration of the project in action
-  - A detailed explanation of your process and the source code
+  - A detailed explanation of your process and/or the source code
   - A post-mortem: does the project do what you want it to? It's okay if it doesn't but please make sure to explain what you learned along the way.
 
 You will be asked to present for 7-10 minutes each.
