@@ -7,6 +7,28 @@ The following will be necessary to consider a homework assignment complete:
   2. **Blog post.** I will expect everyone to document the week's work in some way, via a blog post. Please write about what your goal was, what you tried, what you found simple and what was challenging. Link to the post on this wiki.  
   3. **Question.** Asking questions is one of the best ways to learn more about programming. While we are covering programming fundamentals, please post a code-related question about the material or assignment every week. You don't have to write your name, but I will be counting every week to make sure all of you have posted something.
 
+## Final Project Presentations & Documentation
+Please post documentation of your final project here (in the form of a link to a blog post). Here are the things I am expecting to see in your presentation and documentation:
+  - Title
+  - 1-2 sentence description of the project
+  - Your inspiration and reason for creating this project
+  - What the data set is and what your plan was to visualize it
+  - A working demo, video documentation, or some other illustration of the project in action
+  - A detailed explanation of your process and the source code
+  - A post-mortem: does the project do what you want it to? It's okay if it doesn't but please make sure to explain what you learned along the way.
+
+You will be asked to present for 7-10 minutes each.
+
+### Post Links Here
+  - Adriana:
+  - Amber:
+  - Ben:
+  - Brian:
+  - Connor:
+  - Emily:
+  - Pohan:
+  - Yani:
+
 ## Week 9
 ### Assignment
 - Pick a text - novel, poem, scientific paper, whatever - and utilize it as a data source. Some ideas are:
