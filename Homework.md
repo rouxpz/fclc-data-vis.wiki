@@ -23,12 +23,15 @@ You will be asked to present for 7-10 minutes each.
   - Adriana:
   - Amber:
   - Ben:
-  - Brian:
+  - Brian:https://glo343.wordpress.com/2015/11/12/final-presentation-proposal/ 
   - Connor:
   - Emily:
   - Pohan:
   - Yani:
 
+
+## week 10
+Brian - https://glo343.wordpress.com/2015/12/06/dispersing-rectangles-ii/
 ## Week 9
 ### Assignment
 - Pick a text - novel, poem, scientific paper, whatever - and utilize it as a data source. Some ideas are:
