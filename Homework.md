@@ -22,7 +22,7 @@ You will be asked to present for 7-10 minutes each.
 ### Post Links Here
   - Adriana:
   - Amber:
-  - Ben:
+  - Ben: http://datavizfall2015.blogspot.com/2015/12/final-project-documentation.html
   - Brian:https://glo343.wordpress.com/2015/11/12/final-presentation-proposal/ 
   - Connor:
   - Emily:
