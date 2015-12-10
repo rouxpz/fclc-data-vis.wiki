@@ -25,7 +25,7 @@ You will be asked to present for 7-10 minutes each.
   - Amber: https://amberparris.wordpress.com/2015/12/10/rijks-museum-masterpieces-by-color/
   - Ben: http://datavizfall2015.blogspot.com/2015/12/final-project-documentation.html
   - Brian:https://glo343.wordpress.com/2015/11/12/final-presentation-proposal/ 
-  - Connor:
+  - Connor: https://mannionatfordham.wordpress.com/2015/12/10/a-journalist-walks-into-a-data-artist-class/ (Presentation in full in DropBox)
   - Emily: http://etiberio.weebly.com/data-visualization/final-project
   - Pohan: https://pohanlee.wordpress.com/2015/12/10/final-project-nyc-subway/
   - Yani: https://datavisualizationandrepresentation.wordpress.com/2015/12/10/final-project-documentation/
