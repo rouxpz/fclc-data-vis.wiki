@@ -28,7 +28,7 @@ You will be asked to present for 7-10 minutes each.
   - Connor:
   - Emily:
   - Pohan:
-  - Yani:
+  - Yani: https://datavisualizationandrepresentation.wordpress.com/2015/12/10/final-project-documentation/
 
 
 ## week 10
