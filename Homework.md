@@ -27,7 +27,7 @@ You will be asked to present for 7-10 minutes each.
   - Brian:https://glo343.wordpress.com/2015/11/12/final-presentation-proposal/ 
   - Connor:
   - Emily: http://etiberio.weebly.com/data-visualization/final-project
-  - Pohan:
+  - Pohan: https://pohanlee.wordpress.com/2015/12/10/final-project-nyc-subway/
   - Yani: https://datavisualizationandrepresentation.wordpress.com/2015/12/10/final-project-documentation/
 
 
