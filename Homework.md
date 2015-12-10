@@ -20,7 +20,7 @@ Please post documentation of your final project here (in the form of a link to a
 You will be asked to present for 7-10 minutes each.
 
 ### Post Links Here
-  - Adriana:
+  - Adriana: https://adrianagallina16.wordpress.com/2015/12/10/wordiness-final-project/
   - Amber:
   - Ben: http://datavizfall2015.blogspot.com/2015/12/final-project-documentation.html
   - Brian:https://glo343.wordpress.com/2015/11/12/final-presentation-proposal/ 
