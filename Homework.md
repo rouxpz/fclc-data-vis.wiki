@@ -21,6 +21,7 @@ You will be asked to present for 7-10 minutes each.
 
 ### Post Links Here
   - Adriana: https://adrianagallina16.wordpress.com/2015/12/10/wordiness-final-project/
+    link to presentation: https://docs.google.com/presentation/d/1KA7ZygNJEck8wpLgRqky5wrQ49YK7pvqwn2bzzhDX08/edit#slide=id.gdae18b83e_0_267
   - Amber:
   - Ben: http://datavizfall2015.blogspot.com/2015/12/final-project-documentation.html
   - Brian:https://glo343.wordpress.com/2015/11/12/final-presentation-proposal/ 
